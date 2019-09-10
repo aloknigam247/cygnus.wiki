@@ -5,5 +5,6 @@ It uses pre-written files that are used to parse the source code file and attach
 It creates an optimised database for searching.
 
 ## Quick Links
+> [Release Plan](https://github.com/aloknigam247/cygnus/wiki/Release-Plan-1.0)  
+> [Style Guide](https://github.com/aloknigam247/cygnus/wiki/Style-Guide)  
 > [Workflow](https://github.com/aloknigam247/cygnus/wiki/Workflow)  
-> [Release Plan](https://github.com/aloknigam247/cygnus/wiki/Release-Plan-1.0)
