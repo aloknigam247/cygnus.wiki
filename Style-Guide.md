@@ -1,4 +1,15 @@
 # Style Guide
+## Class Design
+* Naming and order of access specifier should be like this   
+```c++
+class <Name> {
+    /* forward decleration of private types */
+    public: var      /* public variables without any trailing or starting _ */
+    protected: _var  /* protected variable starts with _ */
+    private: __var   /* private variable starts with __ */
+};
+```
+
 ## Command Name
 * Command names and command options should have - as sep
 
@@ -19,11 +30,11 @@
 ```
 
 ## File Names
-File name should be descriptive on their own.
-* **Directories:** directories name should be _ seperated
+The filenames should be descriptive on their own.
+* **Directories:** directories name should be _ separated
 * **Script files:**
   * script files should not have extensions if they are used as commands
-  * script files that are included should have extentions
+  * script files that are included should have extensions
 * **Source code files:** Source code includes c++ compilable and header files
   * compiled files should have .cpp
   * .cpp filename should be descriptive for its content, prefer to name it on Class name it has
@@ -32,7 +43,7 @@ File name should be descriptive on their own.
 * **README:** Readme should be in ALL CAPS
 * **Makefile:**
   * default makefile should be Makefile
-  * other makefile filenames should ends with .mk
+  * other makefile filenames should end with .mk
 
 ## Function
 * Function name should be camel case with first letter in lower case like `functionName`
@@ -43,8 +54,8 @@ void set_variable(<value_type>);
 ```
 
 ## Header
-* One header for one each cpp, with main.cpp as exception
-* Include guard is must in header
+* One header for one each cpp, with main.cpp as an exception
+* Include guard is must in the header
 * Order of header file should be
   * header file of the module
   * system header files by <>
@@ -53,8 +64,8 @@ void set_variable(<value_type>);
 * Name for internal headers should end wiht _p.h
 
 ## Indentation
-* Line length should not me more than 80
-* Spaces should be used in place of tab
+* Line length should not be more than 80
+* Spaces should be used in place of a tab
 * Tab width should be 4
 * Braces style
 ```c++
@@ -80,15 +91,7 @@ prefer c++ cast
 
 ## Type Names
 * Class, Enum, Union should be in camel case with first upper case letter
-* Naming and order of access specifier should be like this   
-```c++
-class <Name> {  
-    public: var
-    protected: _var  /* protected variable starts with _ */
-    private: __var   /* private variable starts with __ */
-};
-```
-* Pointers and references should be with type like `type* type&`
+* Pointers and references should be with a type like `type* type&`
 
 ## Variable Names
 * variables names should be in snake_case
