@@ -56,6 +56,7 @@ void set_variable(<value_type>);
 ## Header
 * One header for one each cpp, with main.cpp as an exception
 * Include guard is must in the header
+  * MACRO should be in CAPS and starts with _
 * Order of header file should be
   * header file of the module
   * system header files by <>
