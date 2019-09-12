@@ -3,10 +3,13 @@
 * Naming and order of access specifier should be like this   
 ```c++
 class <Name> {
-    /* forward decleration of private types */
-    public: var      /* public variables without any trailing or starting _ */
-    protected: _var  /* protected variable starts with _ */
-    private: __var   /* private variable starts with __ */
+    /* forward declaration of private types */
+    public:
+    var      /* public variables without any trailing or starting _ */
+    protected:
+    _var     /* protected variable starts with _ */
+    private:
+    __var    /* private variable starts with __ */
 };
 ```
 
