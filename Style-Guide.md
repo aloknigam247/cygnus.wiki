@@ -68,7 +68,7 @@ void set_variable(<value_type>);
 * Name for internal headers should end wiht _p.h
 
 ## Indentation
-* Line length should not be more than 80
+* Line length should not be more than 100
 * Spaces should be used in place of a tab
 * Tab width should be 4
 * Braces style
