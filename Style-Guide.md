@@ -86,7 +86,7 @@ void function() {
 ```
 
 ## MISC
-use const where possible, obviously with pi_
+use const where possible, obviously with pi_  
 prefer c++ cast
 
 ## Namespace
