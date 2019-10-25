@@ -1,4 +1,3 @@
-\brief This is brief description  
 \# Header 1  
 \## Header 2  
 \### Header 3  
@@ -8,9 +7,9 @@
 [The link text](@ref Log)  
 <http://www.example.com>  
 
-| Right         | Center         | Left         |  
-| ------------: | :------------: | :----------- |  
-| right aligned | center aligned | left aligned |  
+\| Right         | Center         | Left         |  
+\| ------------: | :------------: | :----------- |  
+\| right aligned | center aligned | left aligned |  
 
 ```
 Code section
@@ -24,6 +23,8 @@ Code section
 `single tick`
 [The link text](http://example.net/)
 [The link text](somefile.html) 
+
+\brief This is brief description  
 \file file
 \note Note text
 \par New paragraph
