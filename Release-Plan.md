@@ -1,6 +1,6 @@
 # `Cygnus Release Plan`
 
-## Cygnus 1.0
+## Cygnus v1.0.0
 This is a stable release.
 * Release on Ubuntu store.
 * Documentation is ready to publish.
@@ -8,7 +8,7 @@ This is a stable release.
 * Support for advanced regex.
 * Dedicated logo and UI theme.
 
-### Cygnus 1.0-beta
+### Cygnus v1.0.0-beta
 This beta release has advanced features of alpha release with better testing and performance comparisons. It set the stage for the final release.
 * Negative testing covered
 * Performance stats for comparisons between commits.
@@ -18,7 +18,7 @@ This beta release has advanced features of alpha release with better testing and
 * Shell-like query language support which provides minimal operations like name matching.
 * Grammars can be now read from files.
 
-### Cygnus 1.0-alpha
+### Cygnus v1.0.0-alpha
 This is a basic POC release which implements the very basic functionality of Cygnus.
 * Inbuilt lexer that supports regex operators: ?, . ,*
 * Text-based database that contains information in the simplest format possible.
