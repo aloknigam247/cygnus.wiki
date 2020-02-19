@@ -21,9 +21,8 @@ This beta release has advanced features of alpha release with better testing and
 ### Cygnus 1.0-alpha
 This is a basic POC release which implements the very basic functionality of Cygnus.
 * Inbuilt lexer that supports regex operators: ?, . ,*
-* Inbuilt parser is written based on LR(0) grammar.
 * Text-based database that contains information in the simplest format possible.
-* It prints the database on the console with the file name and line number only.
+* It prints the database on the console with the line.
 * Supports only C type declarations whose grammar is hardcoded in the source code.
 * Basic documentation needed for documentation is provided in source code.
 * Testing includes
